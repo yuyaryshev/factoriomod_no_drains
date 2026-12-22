@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 3.2.0
+Date: 2026-12-22
+  Changes:
+    - Updated for Factorio 2.1.
+    - Update idle power removal for supported machines and keep separate controls for beacons, roboports and radar.
+    - Preserve the option to target only radars without long-range scanning.
+---------------------------------------------------------------------------------------------------
 Version: 3.0.0
 Date: 2026-02-14
   Changes:
